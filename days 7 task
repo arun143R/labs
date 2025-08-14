@@ -1,0 +1,67 @@
+Identify and Remove Suspicious Browser Extensions – Ubuntu Guide
+
+Step 1: Open the Extensions or Add-ons Manager
+On Chrome, Chromium, or Brave, press Alt + F, go to More tools, and select Extensions.
+You can also type chrome://extensions/ in the address bar.
+
+On Firefox, press Ctrl + Shift + A or type about:addons in the address bar to open the Add-ons Manager.
+
+Step 2: Review What’s Installed
+Take a close look at all the extensions in your browser. Watch out for:
+
+Extensions you don’t remember installing.
+
+Odd or irrelevant names.
+
+Extensions that ask for too much access (like all your browsing data).
+
+Poor ratings or bad reviews online.
+
+Step 3: Check the Permissions
+Click Details on each extension to see what it can do. Be careful with any extension that:
+
+Can read and change all your website data.
+
+Can modify website content unnecessarily.
+
+Step 4: Spot the Suspicious Ones
+If you’re unsure about an extension, search for its name along with “safe” or “malware” on Google.
+Remove anything that:
+
+You don’t use.
+
+Has negative reviews.
+
+Seems outdated or unnecessary.
+
+Step 5: Remove or Disable Them
+
+On Chrome, Chromium, or Brave: click Remove or toggle the switch to disable.
+
+On Firefox: click the three-dot menu next to the extension and choose Remove.
+
+Step 6: Restart the Browser
+Close all windows, reopen the browser, and see if performance improves.
+
+Step 7: Know the Risks
+Malicious extensions can be dangerous. They might:
+
+Steal your passwords and cookies.
+
+Inject ads or trackers into websites.
+
+Redirect you to fake sites.
+
+Track your browsing habits without consent.
+
+Example Documentation
+
+Date: 14-Aug-2025
+Browser: Chrome 126 (Ubuntu 22.04)
+
+Extension Name	Status	Reason for Removal
+Video Downloader X	Removed	Requested full site access, bad reviews
+Dark Theme Helper	Kept	Trusted, open-source, good reviews
+WeatherPro	Removed	Outdated, not used, unnecessary
+
+Result: Browser now starts faster, pop-ups have reduced, and security risks are lower.
